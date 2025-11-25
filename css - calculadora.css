@@ -1,0 +1,17 @@
+body{
+    background-color: rgb(4, 4, 139);
+}
+
+h1 {
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    margin: 300px auto;
+    justify-content: center;
+    color: white;
+    padding: 2rem;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2); 
+    width: 90%;
+    max-width: 450px;
+    text-align: center;
+    background-color: rgb(43, 63, 243);
+}
